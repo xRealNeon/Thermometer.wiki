@@ -1,0 +1,1 @@
+1. Open your [FritzBox](http://fritz.box)
